@@ -1,0 +1,251 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding-bottom: 50px;
+}
+
+header {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.btn {
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.btn.primary {
+  background: #3498db;
+  color: white;
+}
+
+.result-badge {
+  color: #f1c40f;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.category-card {
+  background: white;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  padding: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.category-title {
+  color: #e67e22;
+  border-bottom: 3px solid #f1c40f;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+
+.quiz-item {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.question {
+  font-weight: bold;
+  color: #2c3e50;
+  font-size: 1.1rem;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.answer {
+  color: #546e7a;
+  background: #f9f9f9;
+  padding: 10px 15px;
+  border-left: 4px solid #3498db;
+  border-radius: 4px;
+}
+
+.cat-btn {
+  padding: 15px 30px;
+  cursor: pointer;
+  border: 2px solid #3498db;
+  background: white;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cat-btn:hover {
+  background: #3498db;
+  color: white;
+}
+
+.test-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.options label {
+  display: block;
+  padding: 12px;
+  background: #f8f9fa;
+  margin: 8px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+}
+
+.options label:hover {
+  background: #eef2f7;
+}
+
+code {
+  background: #e0e0e0;
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-family: monospace;
+  color: #d63384;
+}
+.result-badge {
+  color: #f1c40f;
+  margin-top: 15px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 8px;
+  border-radius: 5px;
+  display: inline-block;
+}
+header {
+  /* Agar sizda fixed yoki sticky bo'lsa, uni static ga almashtiramiz */
+  position: static;
+  margin-bottom: 20px;
+}
+main {
+  /* Headeringiz taxminan 150px bo'lsa, shuncha joy tashlaymiz */
+  padding-top: 160px;
+}
+/* Barcha tugmalar uchun silliq o'tish */
+.btn {
+  transition: all 0.3s ease;
+  /* Barcha o'zgarishlar 0.3s ichida silliq o'tadi */
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  /* Tugma ustiga borganda biroz tepaga ko'tariladi */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  /* Katta soya beradi */
+  background-color: #1a7bbd;
+  /* Rangi biroz to'qroq bo'ladi */
+}
+
+/* Kategoriya tugmalari uchun (HTML, CSS, JS) */
+.category-btn:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.03);
+  /* Kichikroq kattalashish effekti */
+}/* Kirish animatsiyasi */
+@keyframes fadeInSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.category-card,
+.test-card {
+  animation: fadeInSlideUp 0.6s ease-out forwards;
+  /* 0.6 soniyada silliq chiqadi */
+  margin-bottom: 20px;
+  /* Orasi ochilishiga yordam beradi */
+}
+.result-badge span {
+  transition: all 0.4s ease;
+  /* Natija o'zgarganda silliq o'tish */
+  display: inline-block;
+  /* Transform ishlashi uchun */
+}
+
+.result-badge span:hover {
+  transform: scale(1.05);
+  /* Ustiga borganda biroz kattalashadi */
+  color: #ffd700;
+  /* Yaltiroqroq rang */
+}
+/* Mobil qurilmalar uchun moslashuvchanlik */
+@media (max-width: 768px) {
+  header {
+    padding: 15px 10px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    /* Sarlavhani kichraytiramiz */
+  }
+
+  .container {
+    width: 95%;
+    /* Chetki masofalarni kamaytiramiz */
+    padding: 10px;
+  }
+
+  /* Savol kartalarini mobilga moslash */
+  .category-card {
+    padding: 15px;
+  }
+
+  .quiz-item {
+    flex-direction: column;
+    /* Savol va javobni ustma-ust qilamiz */
+    align-items: flex-start;
+  }
+
+  /* Tugmalarni to'liq kenglikda qilish */
+  .btn {
+    width: 100%;
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  /* Natijalar blokini tartiblash */
+  .result-badge div {
+    flex-direction: column;
+    gap: 5px !important;
+  }
+
+  /* Test variantlarini qulayroq qilish */
+  .test-card label {
+    display: block;
+    padding: 12px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    cursor: pointer;
+  }
+}

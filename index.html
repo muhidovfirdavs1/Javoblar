@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Savol-Javob va Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Frontend Interview Guide</h1>
+    <div class="nav-controls">
+      <button id="start-test-btn" class="btn primary">Test topshirish</button>
+      <button id="back-home-btn" class="btn hidden">Savollarga qaytish</button>
+    </div>
+    <div id="last-result" class="result-badge"></div>
+  </header>
+
+  <div class="container">
+    <div id="category-selector" class="hidden">
+      <h3 style="text-align: center;">Yo'nalishni tanlang:</h3>
+      <div style="display: flex; justify-content: center; gap: 10px;">
+        <button class="cat-btn" onclick="initTest('html')">HTML</button>
+        <button class="cat-btn" onclick="initTest('css')">CSS</button>
+        <button class="cat-btn" onclick="initTest('js')">JS</button>
+      </div>
+    </div>
+
+    <div id="main-content">
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
